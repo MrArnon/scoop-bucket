@@ -1,5 +1,5 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Desktop app for running many AI agent and model sessions",
   "homepage": "https://github.com/MrArnon/peroun",
   "license": "Apache-2.0",
@@ -13,8 +13,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/MrArnon/peroun/releases/download/v0.4.1/Peroun_0.4.1_x64-portable.zip",
-      "hash": "9352829b213d3990b2bc4e7fd2a7be7f9c35e83f0b876fb91db1310c66d46a7a"
+      "url": "https://github.com/MrArnon/peroun/releases/download/v0.4.2/Peroun_0.4.2_x64-portable.zip",
+      "hash": "264b401ea25e6ce6f866a7057a6cdeece7f3dd47fd3ef49c5bc15b881d4a5e0f"
     }
   },
   "bin": "peroun.exe",
